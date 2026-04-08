@@ -1,0 +1,22 @@
+[
+  {"text": "The best way to predict the future is to create it.", "author": "Alan Kay"},
+  {"text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.", "author": "Martin Fowler"},
+  {"text": "First, solve the problem. Then, write the code.", "author": "John Johnson"},
+  {"text": "Experience is the name everyone gives to their mistakes.", "author": "Oscar Wilde"},
+  {"text": "In order to be irreplaceable, one must always be different.", "author": "Coco Chanel"},
+  {"text": "Java is to JavaScript what car is to Carpet.", "author": "Chris Heilmann"},
+  {"text": "Talk is cheap. Show me the code.", "author": "Linus Torvalds"},
+  {"text": "The function of good software is to make the complex appear to be simple.", "author": "Grady Booch"},
+  {"text": "Before software can be reusable it first has to be usable.", "author": "Ralph Johnson"},
+  {"text": "Make it work, make it right, make it fast.", "author": "Kent Beck"},
+  {"text": "Code is like humor. When you have to explain it, it is bad.", "author": "Cory House"},
+  {"text": "The most disastrous thing that you can ever learn is your first programming language.", "author": "Alan Kay"},
+  {"text": "Measuring programming progress by lines of code is like measuring aircraft building progress by weight.", "author": "Bill Gates"},
+  {"text": "Programs must be written for people to read, and only incidentally for machines to execute.", "author": "Harold Abelson"},
+  {"text": "All problems in computer science can be solved by another level of indirection.", "author": "David Wheeler"},
+  {"text": "Debugging is twice as hard as writing the code in the first place.", "author": "Brian Kernighan"},
+  {"text": "The most important property of a program is whether it accomplishes the intention of its user.", "author": "C.A.R. Hoare"},
+  {"text": "Simplicity is the soul of efficiency.", "author": "Austin Freeman"},
+  {"text": "The best programmers are not marginally better than merely good ones. They are an order of magnitude better.", "author": "Randall Stross"},
+  {"text": "It is not enough to do your best; you must know what to do, and then do your best.", "author": "W. Edwards Deming"}
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Fibonacci sequence",
+    "language": "dart",
+    "code": "int fibonacci(int n) {\n  if (n <= 1) return n;\n  return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nvoid main() {\n  for (int i = 0; i < 10; i++) {\n    print(fibonacci(i));\n  }\n}"
+  },
+  {
+    "title": "FutureProvider pattern",
+    "language": "dart",
+    "code": "final userProvider = FutureProvider<User>((ref) async {\n  final repo = ref.read(repositoryProvider);\n  return repo.fetchUser();\n});\n\nclass UserWidget extends ConsumerWidget {\n  const UserWidget({super.key});\n\n  @override\n  Widget build(BuildContext context, WidgetRef ref) {\n    final user = ref.watch(userProvider);\n    return user.when(\n      data: (u) => Text(u.name),\n      loading: () => const CircularProgressIndicator(),\n      error: (e, _) => Text('Error: $e'),\n    );\n  }\n}"
+  },
+  {
+    "title": "Simple HTTP GET",
+    "language": "dart",
+    "code": "import 'dart:convert';\nimport 'package:http/http.dart' as http;\n\nFuture<Map<String, dynamic>> fetchData(String url) async {\n  final response = await http.get(Uri.parse(url));\n  if (response.statusCode == 200) {\n    return jsonDecode(response.body) as Map<String, dynamic>;\n  }\n  throw Exception('Failed to load data: ${response.statusCode}');\n}"
+  }
+]
